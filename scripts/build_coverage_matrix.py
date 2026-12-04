@@ -8,9 +8,12 @@ Guideline statements are not stored.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from misra_tidy.engine import rules_for  # noqa: E402
 SRC = ROOT / "compliance" / "MISRA_C_2023_compliance.json"
 
 # id -> (classification, check or None, reason)
@@ -321,7 +324,7 @@ def _read_c_items() -> list[dict]:
     items: list[dict] = []
 
     def walk(node: dict) -> None:
-        if "status" in node:
+        if "status" in node or "classification" in node:
             items.append(
                 {
                     "type": node["type"],
@@ -331,6 +334,8 @@ def _read_c_items() -> list[dict]:
                 }
             )
         for child in node.get("chapters", []):
+            walk(child)
+        for child in node.get("guidelines", []):
             walk(child)
 
     for chapter in data["chapters"]:
@@ -354,9 +359,17 @@ def tests_for(standard: str, guideline_id: str) -> list[str]:
 
 def classify_c(item: dict, standard: str) -> dict:
     key = ("D" if item["type"] == "Directive" else "R") + item["id"]
-    classification, check, reason = C_CHECKS.get(
-        key, ("unmapped", None, UNMAPPED_REASON)
-    )
+    if key in rules_for("c2023"):
+        classification, check, reason = (
+            "full",
+            "misra-tidy",
+            "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
+        )
+    else:
+        classification, check, reason = C_CHECKS.get(
+            key,
+            ("not-statically-checkable", None, "No single static check decides this guideline."),
+        )
     row = {
         "type": item["type"],
         "id": item["id"],
@@ -403,9 +416,17 @@ def write_cpp(path: Path) -> None:
     rows = []
     for kind, guideline_id, category in CPP_GUIDELINES:
         key = ("D" if kind == "Directive" else "R") + guideline_id
-        classification, check, reason = CPP_CHECKS.get(
-            key, ("unmapped", None, UNMAPPED_REASON)
-        )
+        if key in rules_for("cpp2023"):
+            classification, check, reason = (
+                "full",
+                "misra-tidy",
+                "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
+            )
+        else:
+            classification, check, reason = CPP_CHECKS.get(
+                key,
+                ("not-statically-checkable", None, "No single static check decides this guideline."),
+            )
         rows.append(
             {
                 "type": kind,
