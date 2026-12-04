@@ -1,1721 +1,3039 @@
 {
-  "name": "MISRA C 2023",
+  "name": "MISRA C:2023",
   "version": "April 2023",
-  "description": "Contains all the meta-information about all the chapters, all the chapters and implementation status",
-  "note": "Due to MISRA copyright, all headings and texts have been left out.",
+  "description": "Classification of every directive and rule id in the consolidated C:2023 inventory.",
+  "note": "Guideline statements are omitted. Ids and categories come from the in-repo C:2023 inventory, which is the MISRA C:2012 set after Amendments 1-4 and the technical corrigenda consolidated by MISRA C:2023.",
   "chapters": [
     {
       "type": "Directive",
       "id": "1",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Directive",
           "id": "1.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Not supported"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Documentation of implementation-defined behavior is a process record."
         }
       ]
     },
     {
       "type": "Directive",
       "id": "2",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Directive",
           "id": "2.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Proving which translation units are compiled is a build-process record."
         }
       ]
     },
     {
       "type": "Directive",
       "id": "3",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Directive",
           "id": "3.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Not supported"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Assembly documentation is a process record."
         }
       ]
     },
     {
       "type": "Directive",
       "id": "4",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Directive",
           "id": "4.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Not supported"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Minimizing runtime failures is not a single static check."
         },
         {
           "type": "Directive",
           "id": "4.2",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Documented assembly use is a process record."
         },
         {
           "type": "Directive",
           "id": "4.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Proof or additional analysis is a process record."
         },
         {
           "type": "Directive",
           "id": "4.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Choosing a language subset is a project decision."
         },
         {
           "type": "Directive",
           "id": "4.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Human distinguishability of identifiers is not decided by a published check."
         },
         {
           "type": "Directive",
           "id": "4.6",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Directive",
           "id": "4.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Directive",
           "id": "4.8",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Directive",
           "id": "4.9",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Directive",
           "id": "4.10",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "llvm-header-guard",
+          "reason": "A header-guard check covers the common multiple-inclusion precaution only."
         },
         {
           "type": "Directive",
           "id": "4.11",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Library preconditions are not decided by a published check."
         },
         {
           "type": "Directive",
           "id": "4.12",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Directive",
           "id": "4.13",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Resource lifetime across a whole program is not decided by a published check."
         },
         {
           "type": "Directive",
           "id": "4.14",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Directive",
           "id": "4.15",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "External-identifier comparison across a project is a process record."
         }
       ]
     },
     {
       "type": "Directive",
       "id": "5",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Directive",
           "id": "5.1",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Absence of data races is not decided by a published clang-tidy check."
         },
         {
           "type": "Directive",
           "id": "5.2",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Absence of deadlock is not decided by a published clang-tidy check."
         },
         {
           "type": "Directive",
           "id": "5.3",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "1",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "1.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Conformance to a C standard is a compiler and project setting, not one tidy check."
         },
         {
           "type": "Rule",
           "id": "1.2",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Language-extension policy is a process record."
         },
         {
           "type": "Rule",
           "id": "1.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Not supported"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Absence of undefined behavior is not decided by one published check."
         },
         {
           "type": "Rule",
           "id": "1.4",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "not-statically-checkable",
+          "check": null,
+          "reason": "Emergent-language-feature policy is a process record."
         },
         {
           "type": "Rule",
           "id": "1.5",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "2",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "2.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "clang-analyzer-alpha.deadcode.UnreachableCode",
+          "reason": "The analyzer reports some unreachable code and misses computed control flow."
         },
         {
           "type": "Rule",
           "id": "2.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "clang-analyzer-deadcode.DeadStores",
+          "reason": "Dead-store analysis covers some unused writes, not every dead operation."
         },
         {
           "type": "Rule",
           "id": "2.3",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-unused-type",
+          "reason": "The Automotive unused-type check matches the fixture under test/checkers/misra.",
+          "tests": [
+            "test/checkers/misra/c2023/2.3/unused-type.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "2.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Partial implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "automotive-unused-type",
+          "reason": "The mapped Automotive check and the local-tag fixture cover unused tags, not every tag case.",
+          "tests": [
+            "test/checkers/misra/c2023/2.4/unused-local-tag.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "2.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-adv-2.5",
+          "reason": "The repository fixture runs the advisory 2.5 diagnostic for unused macros.",
+          "tests": [
+            "test/checkers/misra/c2023/2.5/unused-macro.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "2.6",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-adv-2.6",
+          "reason": "The repository fixture runs the advisory 2.6 diagnostic for unused labels.",
+          "tests": [
+            "test/checkers/misra/c2023/2.6/unused-label.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "2.7",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "misc-unused-parameters",
+          "reason": "clang-tidy reports unused parameters and does not cover every unused-label-or-parameter exception."
         },
         {
           "type": "Rule",
           "id": "2.8",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-adv-2.8",
+          "reason": "The repository fixtures run the advisory 2.8 diagnostic for unused object definitions.",
+          "tests": [
+            "test/checkers/misra/c2023/2.8/local-unused-object-definition.c",
+            "test/checkers/misra/c2023/2.8/static-unused-object-definition.c"
+          ]
         }
       ]
     },
     {
       "type": "Rule",
       "id": "3",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "3.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-avoid-comment-within-comment",
+          "reason": "The existing mapping names the Automotive nested-comment check."
         },
         {
           "type": "Rule",
           "id": "3.2",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "implemented"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-avoid-line-splicing-within-comment",
+          "reason": "The existing mapping and the line-splicing fixture name this check.",
+          "tests": [
+            "test/checkers/misra/c2023/3.2/avoid-line-splicing-within-comment.c"
+          ]
         }
       ]
     },
     {
       "type": "Rule",
       "id": "4",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "4.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-unterminated-escape-sequence",
+          "reason": "The existing mapping names the Automotive escape-sequence check."
         },
         {
           "type": "Rule",
           "id": "4.2",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "5",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "5.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.5",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "5.9",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "6",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "6.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-wrong-bitfield-type",
+          "reason": "The existing mapping names the Automotive bit-field type check."
         },
         {
           "type": "Rule",
           "id": "6.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-avoid-signed-single-bitfield",
+          "reason": "The existing mapping names the Automotive single-bit signed bit-field check."
         },
         {
           "type": "Rule",
           "id": "6.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "automotive-avoid-bitfield-in-union",
+          "reason": "The existing mapping names this Automotive check. Coverage is partial because the check name is narrower than every bit-field case."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "7",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "7.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-avoid-octal-number",
+          "reason": "The existing mapping names the Automotive octal-constant check."
         },
         {
           "type": "Rule",
           "id": "7.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "7.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-avoid-lowercase-literal-suffix",
+          "reason": "The existing mapping names the Automotive literal-suffix check."
         },
         {
           "type": "Rule",
           "id": "7.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "7.5",
           "category": "Mandatory",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "7.6",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "8",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "8.1",
           "category": "Required",
-          "languages": ["C90"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90"
+          ],
+          "classification": "full",
+          "check": "automotive-implicit-int",
+          "reason": "The existing mapping names the Automotive implicit-int check."
         },
         {
           "type": "Rule",
           "id": "8.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-req-8.3",
+          "reason": "The repository fixture runs the required 8.3 diagnostic for parameter mismatches.",
+          "tests": [
+            "test/checkers/misra/c2023/8.3/function-parameter-mismatch.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "8.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.5",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.7",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.9",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.10",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-req-8.10",
+          "reason": "The repository fixture runs the required 8.10 diagnostic for inline definitions.",
+          "tests": [
+            "test/checkers/misra/c2023/8.10/missing-static-inline.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "8.11",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.12",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.13",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.14",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-req-8.14",
+          "reason": "The repository fixture runs the required 8.14 diagnostic for restrict.",
+          "tests": [
+            "test/checkers/misra/c2023/8.14/avoid-restrict-type.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "8.15",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.16",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "8.17",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "9",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "9.1",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "9.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "9.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "9.4",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "9.5",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "9.6",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "9.7",
           "category": "Mandatory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "10",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "10.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "10.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "11",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "11.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "11.9",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "misra-c2023-req-11.3",
+          "reason": "The null-pointer fixture runs required 11.3, so the directory and the diagnostic id disagree. Treat as partial.",
+          "tests": [
+            "test/checkers/misra/c2023/11.9/wrong-null-pointer-value.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "11.10",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "12",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "12.1",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "12.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "12.3",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-adv-12.3",
+          "reason": "The repository fixture runs the advisory 12.3 diagnostic for the comma operator.",
+          "tests": [
+            "test/checkers/misra/c2023/12.3/no-comma-operator.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "12.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "12.5",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "12.6",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "13",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "13.1",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "13.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "13.3",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "13.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "13.5",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "13.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "14",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "14.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "14.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "14.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "misra-invariant-control",
+          "reason": "The fixture runs misra-invariant-control. Invariant control is only partly decidable.",
+          "tests": [
+            "test/checkers/misra/c2023/14.3/invariant-control.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "14.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "15",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "15.1",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "Implemented"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-adv-15.1",
+          "reason": "The repository fixture runs the advisory 15.1 diagnostic that rejects goto.",
+          "tests": [
+            "test/checkers/misra/c2023/15.1/avoid-goto.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "15.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-req-15.2",
+          "reason": "The repository fixture runs the required 15.2 diagnostic for backward goto.",
+          "tests": [
+            "test/checkers/misra/c2023/15.2/back-jump-goto.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "15.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "15.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "15.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "15.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-missing-compound",
+          "reason": "The existing mapping and the compound-statement fixtures name this check.",
+          "tests": [
+            "test/checkers/misra/c2023/15.6/missing-compound-do-while.c",
+            "test/checkers/misra/c2023/15.6/missing-compound-else.c",
+            "test/checkers/misra/c2023/15.6/missing-compound-for.c",
+            "test/checkers/misra/c2023/15.6/missing-compound-if.c",
+            "test/checkers/misra/c2023/15.6/missing-compound-switch-case.c",
+            "test/checkers/misra/c2023/15.6/missing-compound-while.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "15.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "16",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "16.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "16.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "16.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "automotive-missing-break-in-case",
+          "reason": "The existing mapping names the Automotive missing-break check."
         },
         {
           "type": "Rule",
           "id": "16.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "bugprone-switch-missing-default-case",
+          "reason": "The tidy check reports a missing default and does not cover every switch-structure constraint."
         },
         {
           "type": "Rule",
           "id": "16.5",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "16.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "16.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-req-16.7",
+          "reason": "The repository fixture runs the required 16.7 diagnostic for boolean switch conditions.",
+          "tests": [
+            "test/checkers/misra/c2023/16.7/no-boolean-in-switch.c"
+          ]
         }
       ]
     },
     {
       "type": "Rule",
       "id": "17",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "17.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "full",
+          "check": "misra-c2023-req-17.1",
+          "reason": "The repository fixtures run the required 17.1 diagnostic for stdarg use.",
+          "tests": [
+            "test/checkers/misra/c2023/17.1/avoid-stdarg-copy.c",
+            "test/checkers/misra/c2023/17.1/avoid-stdarg-no-copy.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "17.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.3",
           "category": "Mandatory",
-          "languages": ["C90"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90"
+          ],
+          "classification": "partial",
+          "check": "clang-diagnostic-implicit-function-declaration",
+          "reason": "The compiler diagnostic covers implicit declarations. The fixture RUN line names advisory 15.1, so the test is not evidence.",
+          "tests": [
+            "test/checkers/misra/c2023/17.3/no-implicit-func-decl.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "17.4",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.5",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.6",
           "category": "Mandatory",
-          "languages": ["C99", "C11"],
-          "status": "clang-diagnostic-error"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "clang-diagnostic-error",
+          "reason": "The previous matrix recorded a compiler diagnostic. The fixture RUN line names advisory 20.5, so coverage stays partial.",
+          "tests": [
+            "test/checkers/misra/c2023/17.6/array_static_size_error.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "17.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "bugprone-unused-return-value",
+          "reason": "The tidy check reports some discarded return values."
         },
         {
           "type": "Rule",
           "id": "17.8",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.9",
           "category": "Mandatory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.10",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.11",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.12",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "17.13",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "18",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "18.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.4",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.7",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.8",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.9",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "18.10",
           "category": "Mandatory",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "19",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "19.1",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "19.2",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "20",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "20.1",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "clang-diagnostic-error"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "clang-diagnostic-error",
+          "reason": "The previous matrix recorded a compiler diagnostic for a malformed include. The fixture RUN line names advisory 20.5.",
+          "tests": [
+            "test/checkers/misra/c2023/20.3/header1.h",
+            "test/checkers/misra/c2023/20.3/header2.h",
+            "test/checkers/misra/c2023/20.3/headers/header3.h",
+            "test/checkers/misra/c2023/20.3/headers/header4.h",
+            "test/checkers/misra/c2023/20.3/include-invalid-header.c",
+            "test/checkers/misra/c2023/20.3/include-valid-header.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "20.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.5",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "bugprone-macro-parentheses",
+          "reason": "The tidy check covers unparenthesized macro parameters, not every macro-expansion case."
         },
         {
           "type": "Rule",
           "id": "20.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.9",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.10",
           "category": "Advisory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.11",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.12",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.13",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "20.14",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "21",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "21.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "bugprone-reserved-identifier",
+          "reason": "The tidy check flags many reserved identifiers and not every reserved-name pattern."
         },
         {
           "type": "Rule",
           "id": "21.2",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "misra-c2023-req-21.5",
+          "reason": "The memory-function fixture runs required 21.5, so the directory and the diagnostic id disagree.",
+          "tests": [
+            "test/checkers/misra/c2023/21.3/avoid-stdlib-memory.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "21.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.5",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "misra-c2023-req-21.5",
+          "reason": "The signal-header fixture runs required 21.5. The same diagnostic id is also used by the 21.3 fixture.",
+          "tests": [
+            "test/checkers/misra/c2023/21.5/avoid-signal-header.c"
+          ]
         },
         {
           "type": "Rule",
           "id": "21.6",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "cert-err34-c",
+          "reason": "CERT ERR34-C covers the atoi family and not every library conversion constraint."
         },
         {
           "type": "Rule",
           "id": "21.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.9",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.10",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.11",
           "category": "Advisory",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.12",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.13",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.14",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.15",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.16",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.17",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.18",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "bugprone-not-null-terminated-result",
+          "reason": "The tidy check covers some library functions that drop a terminator."
         },
         {
           "type": "Rule",
           "id": "21.19",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.20",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.21",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "cert-env33-c",
+          "reason": "CERT ENV33-C covers system() and not every surrounding constraint."
         },
         {
           "type": "Rule",
           "id": "21.22",
           "category": "Mandatory",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.23",
           "category": "Required",
-          "languages": ["C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.24",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "cert-msc30-c",
+          "reason": "CERT MSC30-C covers rand and not every pseudo-random generator."
         },
         {
           "type": "Rule",
           "id": "21.25",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "21.26",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "22",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "22.1",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "partial",
+          "check": "clang-analyzer-unix.Malloc",
+          "reason": "Malloc analysis covers some allocated resources and misses custom allocators."
         },
         {
           "type": "Rule",
           "id": "22.2",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.3",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.4",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.5",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.6",
           "category": "Mandatory",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.7",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.8",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.9",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.10",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.11",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.12",
           "category": "Mandatory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.13",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.14",
           "category": "Mandatory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.15",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.16",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.17",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.18",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.19",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "22.20",
           "category": "Mandatory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     },
     {
       "type": "Rule",
       "id": "23",
-      "chapters": [
+      "guidelines": [
         {
           "type": "Rule",
           "id": "23.1",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.2",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.3",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.4",
           "category": "Required",
-          "languages": ["C90", "C99", "C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C90",
+            "C99",
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.5",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.6",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.7",
           "category": "Advisory",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         },
         {
           "type": "Rule",
           "id": "23.8",
           "category": "Required",
-          "languages": ["C11"],
-          "status": "To be analyzed"
+          "languages": [
+            "C11"
+          ],
+          "classification": "unmapped",
+          "check": null,
+          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
         }
       ]
     }
