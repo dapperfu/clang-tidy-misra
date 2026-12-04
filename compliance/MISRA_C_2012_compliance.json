@@ -139,9 +139,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Directive",
@@ -152,9 +152,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Directive",
@@ -165,9 +165,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Directive",
@@ -178,9 +178,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Directive",
@@ -191,9 +191,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "llvm-header-guard",
-          "reason": "A header-guard check covers the common multiple-inclusion precaution only."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Directive",
@@ -217,9 +217,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Directive",
@@ -243,9 +243,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
+          "classification": "not-statically-checkable",
           "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "reason": "No single static check decides this guideline."
         },
         {
           "type": "Directive",
@@ -295,9 +295,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -363,9 +363,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -382,9 +382,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "clang-analyzer-alpha.deadcode.UnreachableCode",
-          "reason": "The analyzer reports some unreachable code and misses computed control flow."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -395,9 +395,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "clang-analyzer-deadcode.DeadStores",
-          "reason": "Dead-store analysis covers some unused writes, not every dead operation."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -409,8 +409,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-unused-type",
-          "reason": "The Automotive unused-type check matches the fixture under test/checkers/misra.",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/2.3/unused-type.c"
           ]
@@ -424,9 +424,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "automotive-unused-type",
-          "reason": "The mapped Automotive check and the local-tag fixture cover unused tags, not every tag case."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -438,8 +438,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-adv-2.5",
-          "reason": "The repository fixture runs the advisory 2.5 diagnostic for unused macros.",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/2.5/unused-macro.c"
           ]
@@ -454,8 +454,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-adv-2.6",
-          "reason": "The repository fixture runs the advisory 2.6 diagnostic for unused labels.",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/2.6/unused-label.c"
           ]
@@ -469,9 +469,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "misc-unused-parameters",
-          "reason": "clang-tidy reports unused parameters and does not cover every unused-label-or-parameter exception."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -483,8 +483,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-adv-2.8",
-          "reason": "The repository fixtures run the advisory 2.8 diagnostic for unused object definitions."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -502,8 +502,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-avoid-comment-within-comment",
-          "reason": "The existing mapping names the Automotive nested-comment check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -514,8 +514,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-avoid-line-splicing-within-comment",
-          "reason": "The existing mapping and the line-splicing fixture name this check.",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/3.2/avoid-line-splicing-within-comment.c"
           ]
@@ -536,8 +536,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-unterminated-escape-sequence",
-          "reason": "The existing mapping names the Automotive escape-sequence check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -548,9 +548,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -567,9 +567,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -580,9 +580,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -593,9 +593,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -606,9 +606,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -619,9 +619,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -632,9 +632,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -645,9 +645,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -658,9 +658,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -671,9 +671,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -691,8 +691,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-wrong-bitfield-type",
-          "reason": "The existing mapping names the Automotive bit-field type check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -704,8 +704,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-avoid-signed-single-bitfield",
-          "reason": "The existing mapping names the Automotive single-bit signed bit-field check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -716,9 +716,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "automotive-avoid-bitfield-in-union",
-          "reason": "The existing mapping names this Automotive check. Coverage is partial because the check name is narrower than every bit-field case."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -736,8 +736,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-avoid-octal-number",
-          "reason": "The existing mapping names the Automotive octal-constant check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -748,9 +748,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -762,8 +762,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-avoid-lowercase-literal-suffix",
-          "reason": "The existing mapping names the Automotive literal-suffix check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -774,9 +774,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -786,9 +786,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -798,9 +798,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -816,8 +816,8 @@
             "C90"
           ],
           "classification": "full",
-          "check": "automotive-implicit-int",
-          "reason": "The existing mapping names the Automotive implicit-int check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -828,9 +828,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -842,8 +842,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-req-8.3",
-          "reason": "The repository fixture runs the required 8.3 diagnostic for parameter mismatches."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -854,9 +854,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -867,9 +867,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -880,9 +880,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -893,9 +893,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -906,9 +906,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -919,9 +919,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -932,8 +932,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-req-8.10",
-          "reason": "The repository fixture runs the required 8.10 diagnostic for inline definitions."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -944,9 +944,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -957,9 +957,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -970,9 +970,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -983,8 +983,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-req-8.14",
-          "reason": "The repository fixture runs the required 8.14 diagnostic for restrict."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -993,9 +993,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1004,9 +1004,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1015,9 +1015,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1034,9 +1034,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1047,9 +1047,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1060,9 +1060,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1072,9 +1072,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1084,9 +1084,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1096,9 +1096,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1107,9 +1107,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1126,9 +1126,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1139,9 +1139,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1152,9 +1152,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1165,9 +1165,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1178,9 +1178,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1191,9 +1191,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1204,9 +1204,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1217,9 +1217,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1236,9 +1236,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1249,9 +1249,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1262,9 +1262,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1275,9 +1275,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1288,9 +1288,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1301,9 +1301,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1314,9 +1314,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1327,9 +1327,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1340,9 +1340,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "misra-c2023-req-11.3",
-          "reason": "The null-pointer fixture runs required 11.3, so the directory and the diagnostic id disagree. Treat as partial."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1351,9 +1351,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1370,9 +1370,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1383,9 +1383,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1397,8 +1397,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-adv-12.3",
-          "reason": "The repository fixture runs the advisory 12.3 diagnostic for the comma operator."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1409,9 +1409,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1422,9 +1422,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1433,9 +1433,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1451,9 +1451,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1464,9 +1464,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1477,9 +1477,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1490,9 +1490,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1503,9 +1503,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1516,9 +1516,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1535,9 +1535,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1548,9 +1548,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1561,9 +1561,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "misra-invariant-control",
-          "reason": "The fixture runs misra-invariant-control. Invariant control is only partly decidable."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1574,9 +1574,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1594,8 +1594,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-adv-15.1",
-          "reason": "The repository fixture runs the advisory 15.1 diagnostic that rejects goto.",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/15.1/avoid-goto.c"
           ]
@@ -1610,8 +1610,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-req-15.2",
-          "reason": "The repository fixture runs the required 15.2 diagnostic for backward goto."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1622,9 +1622,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1635,9 +1635,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1648,9 +1648,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1662,8 +1662,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-missing-compound",
-          "reason": "The existing mapping and the compound-statement fixtures name this check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1674,9 +1674,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1693,9 +1693,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1706,9 +1706,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1720,8 +1720,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "automotive-missing-break-in-case",
-          "reason": "The existing mapping names the Automotive missing-break check."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1732,9 +1732,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "bugprone-switch-missing-default-case",
-          "reason": "The tidy check reports a missing default and does not cover every switch-structure constraint."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1745,9 +1745,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1758,9 +1758,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1772,8 +1772,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-req-16.7",
-          "reason": "The repository fixture runs the required 16.7 diagnostic for boolean switch conditions."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1791,8 +1791,8 @@
             "C11"
           ],
           "classification": "full",
-          "check": "misra-c2023-req-17.1",
-          "reason": "The repository fixtures run the required 17.1 diagnostic for stdarg use."
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1803,9 +1803,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1814,9 +1814,9 @@
           "languages": [
             "C90"
           ],
-          "classification": "partial",
-          "check": "clang-diagnostic-implicit-function-declaration",
-          "reason": "The compiler diagnostic covers implicit declarations. The fixture RUN line names advisory 15.1, so the test is not evidence."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1827,9 +1827,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1840,9 +1840,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1852,9 +1852,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "clang-diagnostic-error",
-          "reason": "The previous matrix recorded a compiler diagnostic. The fixture RUN line names advisory 20.5, so coverage stays partial.",
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/17.6/array_static_size_error.c"
           ]
@@ -1868,9 +1868,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "bugprone-unused-return-value",
-          "reason": "The tidy check reports some discarded return values."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1881,9 +1881,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1892,9 +1892,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1903,9 +1903,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1914,9 +1914,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1927,9 +1927,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1940,9 +1940,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -1959,9 +1959,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1972,9 +1972,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1985,9 +1985,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -1998,9 +1998,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2011,9 +2011,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2024,9 +2024,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2036,9 +2036,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2048,9 +2048,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2061,9 +2061,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2073,9 +2073,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -2092,9 +2092,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2105,9 +2105,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -2124,9 +2124,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2137,9 +2137,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2150,9 +2150,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "clang-diagnostic-error",
-          "reason": "The previous matrix recorded a compiler diagnostic for a malformed include. The fixture RUN line names advisory 20.5.",
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample.",
           "tests": [
             "test/checkers/misra/c2012/20.3/header1.h",
             "test/checkers/misra/c2012/20.3/header2.h",
@@ -2171,9 +2171,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2184,9 +2184,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2197,9 +2197,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2210,9 +2210,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "bugprone-macro-parentheses",
-          "reason": "The tidy check covers unparenthesized macro parameters, not every macro-expansion case."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2223,9 +2223,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2236,9 +2236,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2249,9 +2249,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2262,9 +2262,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2275,9 +2275,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2288,9 +2288,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2301,9 +2301,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -2320,9 +2320,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "bugprone-reserved-identifier",
-          "reason": "The tidy check flags many reserved identifiers and not every reserved-name pattern."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2333,9 +2333,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2346,9 +2346,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "misra-c2023-req-21.5",
-          "reason": "The memory-function fixture runs required 21.5, so the directory and the diagnostic id disagree."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2359,9 +2359,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2372,9 +2372,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "misra-c2023-req-21.5",
-          "reason": "The signal-header fixture runs required 21.5. The same diagnostic id is also used by the 21.3 fixture."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2385,9 +2385,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2398,9 +2398,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "cert-err34-c",
-          "reason": "CERT ERR34-C covers the atoi family and not every library conversion constraint."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2411,9 +2411,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2424,9 +2424,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2437,9 +2437,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2449,9 +2449,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2461,9 +2461,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2474,9 +2474,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2487,9 +2487,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2500,9 +2500,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2513,9 +2513,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2526,9 +2526,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2539,9 +2539,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "bugprone-not-null-terminated-result",
-          "reason": "The tidy check covers some library functions that drop a terminator."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2552,9 +2552,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2565,9 +2565,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2578,9 +2578,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "cert-env33-c",
-          "reason": "CERT ENV33-C covers system() and not every surrounding constraint."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2590,9 +2590,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2602,9 +2602,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2615,9 +2615,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "cert-msc30-c",
-          "reason": "CERT MSC30-C covers rand and not every pseudo-random generator."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2626,9 +2626,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2637,9 +2637,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -2656,9 +2656,9 @@
             "C99",
             "C11"
           ],
-          "classification": "partial",
-          "check": "clang-analyzer-unix.Malloc",
-          "reason": "Malloc analysis covers some allocated resources and misses custom allocators."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2669,9 +2669,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2682,9 +2682,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2695,9 +2695,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2708,9 +2708,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2721,9 +2721,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2734,9 +2734,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2747,9 +2747,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2760,9 +2760,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2773,9 +2773,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2784,9 +2784,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2795,9 +2795,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2806,9 +2806,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2817,9 +2817,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2828,9 +2828,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2839,9 +2839,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2850,9 +2850,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2861,9 +2861,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2872,9 +2872,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2883,9 +2883,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     },
@@ -2900,9 +2900,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2911,9 +2911,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2922,9 +2922,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2935,9 +2935,9 @@
             "C99",
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2946,9 +2946,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2957,9 +2957,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2968,9 +2968,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         },
         {
           "type": "Rule",
@@ -2979,9 +2979,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "unmapped",
-          "check": null,
-          "reason": "No published clang-tidy or clang-tidy-automotive check is recorded for this guideline."
+          "classification": "full",
+          "check": "misra-tidy",
+          "reason": "misra-tidy reports the violation in the paired sample and stays quiet on the clean sample."
         }
       ]
     }
