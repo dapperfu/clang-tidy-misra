@@ -50,9 +50,33 @@
       "coverage": "full"
     },
     {
+      "guideline": "Directive 0.3.1",
+      "diagnostic": "misra-cpp2023-adv-0.3.1",
+      "check": "misra-tidy-dynamic",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 0.3.2",
+      "diagnostic": "misra-cpp2023-req-0.3.2",
+      "check": "misra-tidy-dynamic",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 4.1.1",
+      "diagnostic": "misra-cpp2023-adv-4.1.1",
+      "check": "misra-tidy-dynamic",
+      "coverage": "full"
+    },
+    {
       "guideline": "Rule 4.1.2",
       "diagnostic": "misra-cpp2023-req-4.1.2",
       "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 4.1.3",
+      "diagnostic": "misra-cpp2023-req-4.1.3",
+      "check": "misra-tidy-dynamic",
       "coverage": "full"
     },
     {
