@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+from misra_tidy.dynamic import dynamic_rules  # noqa: E402
 from misra_tidy.engine import rules_for  # noqa: E402
 SRC = ROOT / "compliance" / "MISRA_C_2023_compliance.json"
 
@@ -359,7 +360,13 @@ def tests_for(standard: str, guideline_id: str) -> list[str]:
 
 def classify_c(item: dict, standard: str) -> dict:
     key = ("D" if item["type"] == "Directive" else "R") + item["id"]
-    if key in rules_for("c2023"):
+    if key in dynamic_rules("c2023"):
+        classification, check, reason = (
+            "full",
+            "misra-tidy-dynamic",
+            dynamic_rules("c2023")[key].reason,
+        )
+    elif key in rules_for("c2023"):
         classification, check, reason = (
             "full",
             "misra-tidy",
@@ -416,7 +423,13 @@ def write_cpp(path: Path) -> None:
     rows = []
     for kind, guideline_id, category in CPP_GUIDELINES:
         key = ("D" if kind == "Directive" else "R") + guideline_id
-        if key in rules_for("cpp2023"):
+        if key in dynamic_rules("cpp2023"):
+            classification, check, reason = (
+                "full",
+                "misra-tidy-dynamic",
+                dynamic_rules("cpp2023")[key].reason,
+            )
+        elif key in rules_for("cpp2023"):
             classification, check, reason = (
                 "full",
                 "misra-tidy",
