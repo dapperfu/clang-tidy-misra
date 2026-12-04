@@ -17,9 +17,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Documentation of implementation-defined behavior is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "A signed shift is accepted only when the evidence record documents that implementation-defined behavior."
         }
       ]
     },
@@ -36,9 +36,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Proving which translation units are compiled is a build-process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The translation unit is compiled and any compiler error is a finding."
         }
       ]
     },
@@ -55,9 +55,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Assembly documentation is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "Assembly is accepted only with an evidence entry."
         }
       ]
     },
@@ -74,9 +74,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Minimizing runtime failures is not a single static check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The program is executed under UndefinedBehaviorSanitizer."
         },
         {
           "type": "Directive",
@@ -87,9 +87,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Documented assembly use is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "Assembly is accepted only with an evidence entry."
         },
         {
           "type": "Directive",
@@ -100,9 +100,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Proof or additional analysis is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "Assembly is accepted only with an evidence entry."
         },
         {
           "type": "Directive",
@@ -113,9 +113,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Choosing a language subset is a project decision."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The selected language subset is an evidence record."
         },
         {
           "type": "Directive",
@@ -126,9 +126,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Human distinguishability of identifiers is not decided by a published check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "Visual identifier review is an evidence record."
         },
         {
           "type": "Directive",
@@ -204,9 +204,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Library preconditions are not decided by a published check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "A library call that violates its precondition is executed and must fault."
         },
         {
           "type": "Directive",
@@ -230,9 +230,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Resource lifetime across a whole program is not decided by a published check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "Allocated resources are accepted only when evidence records their release."
         },
         {
           "type": "Directive",
@@ -243,9 +243,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "No single static check decides this guideline."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "External input is accepted only when evidence records validation."
         },
         {
           "type": "Directive",
@@ -256,9 +256,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "External-identifier comparison across a project is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "External-identifier comparison is an evidence record."
         }
       ]
     },
@@ -273,9 +273,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Absence of data races is not decided by a published clang-tidy check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The program is executed under ThreadSanitizer."
         },
         {
           "type": "Directive",
@@ -284,9 +284,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Absence of deadlock is not decided by a published clang-tidy check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The program is executed under ThreadSanitizer, which reports lock-order inversions."
         },
         {
           "type": "Directive",
@@ -314,9 +314,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Conformance to a C standard is a compiler and project setting, not one tidy check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The translation unit is compiled as C11 with pedantic errors."
         },
         {
           "type": "Rule",
@@ -327,9 +327,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Language-extension policy is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "A pedantic failure is waived only by an extensions evidence entry."
         },
         {
           "type": "Rule",
@@ -340,9 +340,9 @@
             "C99",
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Absence of undefined behavior is not decided by one published check."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "The program is executed under UndefinedBehaviorSanitizer."
         },
         {
           "type": "Rule",
@@ -351,9 +351,9 @@
           "languages": [
             "C11"
           ],
-          "classification": "not-statically-checkable",
-          "check": null,
-          "reason": "Emergent-language-feature policy is a process record."
+          "classification": "full",
+          "check": "misra-tidy-dynamic",
+          "reason": "Deprecated language forms are rejected by a pedantic C11 compile."
         },
         {
           "type": "Rule",
