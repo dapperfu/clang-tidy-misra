@@ -719,7 +719,7 @@ RULES: dict[str, Rule] = {
         "#ifdef X\n#endif\n",
         r"#\s*if\s+defined\s*\(",
     ),
-    "R20.10": pattern("#define S(x) #x\n", "#define VALUE 1\n", r"#\s*define[\s\S]*#\s*[A-Za-z_]"),
+    "R20.10": pattern("#define S(x) #x\n", "#define VALUE 1\n", r"#\s*define[^\n]*#\s*[A-Za-z_]"),
     "R20.11": pattern(
         "#define BAD(x) #x ## y\n",
         "#define VALUE 1\n",
