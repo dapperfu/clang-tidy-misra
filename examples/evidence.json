@@ -1,0 +1,10 @@
+{
+  "implementation-defined": ["none used"],
+  "assembly": ["none used"],
+  "language-subset": ["c11"],
+  "identifier-review": ["reviewed"],
+  "resources": ["none allocated"],
+  "taint-validated": ["no external input"],
+  "external-identifiers": ["compared"],
+  "extensions": ["none used"]
+}
