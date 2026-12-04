@@ -1,68 +1,269 @@
-
 {
-  "name": "MISRA C 2023",
-  "metadata": "MISRA_C_2023_headings.json",
-  "diagnostic-mappings":
-  [
+  "name": "MISRA C:2023",
+  "diagnostic-mappings": [
     {
-      "name": "misra-c2023-adv-2.4",
-      "replace": "automotive-unused-type",
-      "ref": "rule 2.4"
-    },
-    {
-      "name": "misra-c2023-req-3.2",
-      "replace": "automotive-avoid-line-splicing-within-comment",
-      "ref": "rule 3.2"
+      "guideline": "Directive 4.10",
+      "diagnostic": "misra-c2023-req-4.10",
+      "check": "llvm-header-guard",
+      "coverage": "partial"
     },
     {
-      "name": "misra-c2023-req-3.3",
-      "replace": "automotive-avoid-comment-within-comment",
-      "ref": "rule 3.3"
+      "guideline": "Rule 2.1",
+      "diagnostic": "misra-c2023-req-2.1",
+      "check": "clang-analyzer-alpha.deadcode.UnreachableCode",
+      "coverage": "partial"
     },
     {
-      "name": "misra-c2023-req-4.1",
-      "replace": "automotive-unterminated-escape-sequence",
-      "ref": "rule 4.1"
-    },
-    {    
-      "name": "misra-c2023-req-6.1",
-      "replace": "automotive-wrong-bitfield-type",
-      "ref": "rule 6.1"
-    },
-    {    
-      "name": "misra-c2023-req-6.2",
-      "replace": "automotive-avoid-signed-single-bitfield",
-      "ref": "rule X.Y"
-    },
-    {    
-      "name": "misra-c2023-???-6.3",
-      "replace": "automotive-avoid-bitfield-in-union",
-      "ref": "rule 6.3"
-    },
-    {    
-      "name": "misra-c2023-req-7.1",
-      "replace": "automotive-avoid-octal-number",
-      "ref": "rule 7.1"
-    },
-    {    
-      "name": "misra-c2023-req-7.3",
-      "replace": "automotive-avoid-lowercase-literal-suffix",
-      "ref": "rule 7.3"
-    },
-    {    
-      "name": "misra-c2023-req-8.1",
-      "replace": "automotive-implicit-int",
-      "ref": "rule 7.3"
-    },  
-    {
-      "name": "misra-c2023-req-15.6",
-      "replace": "automotive-missing-compound",
-      "ref": "rule 15.6"
+      "guideline": "Rule 2.2",
+      "diagnostic": "misra-c2023-req-2.2",
+      "check": "clang-analyzer-deadcode.DeadStores",
+      "coverage": "partial"
     },
     {
-      "name": "misra-c2023-req-16.3",
-      "replace": "automotive-missing-break-in-case",
-      "ref": "rule 16.3"
+      "guideline": "Rule 2.3",
+      "diagnostic": "misra-c2023-adv-2.3",
+      "check": "automotive-unused-type",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 2.4",
+      "diagnostic": "misra-c2023-adv-2.4",
+      "check": "automotive-unused-type",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 2.5",
+      "diagnostic": "misra-c2023-adv-2.5",
+      "check": "misra-c2023-adv-2.5",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 2.6",
+      "diagnostic": "misra-c2023-adv-2.6",
+      "check": "misra-c2023-adv-2.6",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 2.7",
+      "diagnostic": "misra-c2023-adv-2.7",
+      "check": "misc-unused-parameters",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 2.8",
+      "diagnostic": "misra-c2023-adv-2.8",
+      "check": "misra-c2023-adv-2.8",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 3.1",
+      "diagnostic": "misra-c2023-req-3.1",
+      "check": "automotive-avoid-comment-within-comment",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 3.2",
+      "diagnostic": "misra-c2023-req-3.2",
+      "check": "automotive-avoid-line-splicing-within-comment",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 4.1",
+      "diagnostic": "misra-c2023-req-4.1",
+      "check": "automotive-unterminated-escape-sequence",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.1",
+      "diagnostic": "misra-c2023-req-6.1",
+      "check": "automotive-wrong-bitfield-type",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.2",
+      "diagnostic": "misra-c2023-req-6.2",
+      "check": "automotive-avoid-signed-single-bitfield",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.3",
+      "diagnostic": "misra-c2023-req-6.3",
+      "check": "automotive-avoid-bitfield-in-union",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 7.1",
+      "diagnostic": "misra-c2023-req-7.1",
+      "check": "automotive-avoid-octal-number",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.3",
+      "diagnostic": "misra-c2023-req-7.3",
+      "check": "automotive-avoid-lowercase-literal-suffix",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.1",
+      "diagnostic": "misra-c2023-req-8.1",
+      "check": "automotive-implicit-int",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.3",
+      "diagnostic": "misra-c2023-req-8.3",
+      "check": "misra-c2023-req-8.3",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.10",
+      "diagnostic": "misra-c2023-req-8.10",
+      "check": "misra-c2023-req-8.10",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.14",
+      "diagnostic": "misra-c2023-req-8.14",
+      "check": "misra-c2023-req-8.14",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.9",
+      "diagnostic": "misra-c2023-req-11.9",
+      "check": "misra-c2023-req-11.3",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 12.3",
+      "diagnostic": "misra-c2023-adv-12.3",
+      "check": "misra-c2023-adv-12.3",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 14.3",
+      "diagnostic": "misra-c2023-req-14.3",
+      "check": "misra-invariant-control",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 15.1",
+      "diagnostic": "misra-c2023-adv-15.1",
+      "check": "misra-c2023-adv-15.1",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.2",
+      "diagnostic": "misra-c2023-req-15.2",
+      "check": "misra-c2023-req-15.2",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.6",
+      "diagnostic": "misra-c2023-req-15.6",
+      "check": "automotive-missing-compound",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.3",
+      "diagnostic": "misra-c2023-req-16.3",
+      "check": "automotive-missing-break-in-case",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.4",
+      "diagnostic": "misra-c2023-req-16.4",
+      "check": "bugprone-switch-missing-default-case",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 16.7",
+      "diagnostic": "misra-c2023-req-16.7",
+      "check": "misra-c2023-req-16.7",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.1",
+      "diagnostic": "misra-c2023-req-17.1",
+      "check": "misra-c2023-req-17.1",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.3",
+      "diagnostic": "misra-c2023-man-17.3",
+      "check": "clang-diagnostic-implicit-function-declaration",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 17.6",
+      "diagnostic": "misra-c2023-man-17.6",
+      "check": "clang-diagnostic-error",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 17.7",
+      "diagnostic": "misra-c2023-req-17.7",
+      "check": "bugprone-unused-return-value",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 20.3",
+      "diagnostic": "misra-c2023-req-20.3",
+      "check": "clang-diagnostic-error",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 20.7",
+      "diagnostic": "misra-c2023-req-20.7",
+      "check": "bugprone-macro-parentheses",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.1",
+      "diagnostic": "misra-c2023-req-21.1",
+      "check": "bugprone-reserved-identifier",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.3",
+      "diagnostic": "misra-c2023-req-21.3",
+      "check": "misra-c2023-req-21.5",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.5",
+      "diagnostic": "misra-c2023-req-21.5",
+      "check": "misra-c2023-req-21.5",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.7",
+      "diagnostic": "misra-c2023-req-21.7",
+      "check": "cert-err34-c",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.18",
+      "diagnostic": "misra-c2023-man-21.18",
+      "check": "bugprone-not-null-terminated-result",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.21",
+      "diagnostic": "misra-c2023-req-21.21",
+      "check": "cert-env33-c",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 21.24",
+      "diagnostic": "misra-c2023-req-21.24",
+      "check": "cert-msc30-c",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 22.1",
+      "diagnostic": "misra-c2023-req-22.1",
+      "check": "clang-analyzer-unix.Malloc",
+      "coverage": "partial"
     }
   ]
 }
