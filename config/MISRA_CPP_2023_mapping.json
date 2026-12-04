@@ -1,0 +1,191 @@
+{
+  "name": "MISRA C++:2023",
+  "diagnostic-mappings": [
+    {
+      "guideline": "Rule 0.0.1",
+      "diagnostic": "misra-cpp2023-req-0.0.1",
+      "check": "clang-analyzer-alpha.deadcode.UnreachableCode",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 0.0.2",
+      "diagnostic": "misra-cpp2023-adv-0.0.2",
+      "check": "bugprone-redundant-branch-condition",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 0.1.2",
+      "diagnostic": "misra-cpp2023-adv-0.1.2",
+      "check": "bugprone-unused-return-value",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 0.2.1",
+      "diagnostic": "misra-cpp2023-adv-0.2.1",
+      "check": "bugprone-unused-local-non-trivial-variable",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 0.2.2",
+      "diagnostic": "misra-cpp2023-req-0.2.2",
+      "check": "misc-unused-parameters",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 4.6.1",
+      "diagnostic": "misra-cpp2023-req-4.6.1",
+      "check": "clang-diagnostic-unsequenced",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 7.11.1",
+      "diagnostic": "misra-cpp2023-req-7.11.1",
+      "check": "modernize-use-nullptr",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 8.2.2",
+      "diagnostic": "misra-cpp2023-req-8.2.2",
+      "check": "cppcoreguidelines-pro-type-cstyle-cast",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 8.2.3",
+      "diagnostic": "misra-cpp2023-req-8.2.3",
+      "check": "cppcoreguidelines-pro-type-const-cast",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 8.2.5",
+      "diagnostic": "misra-cpp2023-req-8.2.5",
+      "check": "cppcoreguidelines-pro-type-reinterpret-cast",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.7.1",
+      "diagnostic": "misra-cpp2023-req-8.7.1",
+      "check": "cppcoreguidelines-pro-bounds-pointer-arithmetic",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 9.3.1",
+      "diagnostic": "misra-cpp2023-req-9.3.1",
+      "check": "readability-braces-around-statements",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.4.2",
+      "diagnostic": "misra-cpp2023-req-9.4.2",
+      "check": "bugprone-switch-missing-default-case",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 9.6.1",
+      "diagnostic": "misra-cpp2023-adv-9.6.1",
+      "check": "cppcoreguidelines-avoid-goto",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.6.5",
+      "diagnostic": "misra-cpp2023-req-9.6.5",
+      "check": "clang-diagnostic-return-type",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 10.4.1",
+      "diagnostic": "misra-cpp2023-req-10.4.1",
+      "check": "hicpp-no-assembler",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.3.1",
+      "diagnostic": "misra-cpp2023-adv-11.3.1",
+      "check": "cppcoreguidelines-avoid-c-arrays",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 11.6.2",
+      "diagnostic": "misra-cpp2023-req-11.6.2",
+      "check": "clang-analyzer-core.uninitialized.Assign",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 12.3.1",
+      "diagnostic": "misra-cpp2023-req-12.3.1",
+      "check": "cppcoreguidelines-pro-type-union-access",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 15.0.1",
+      "diagnostic": "misra-cpp2023-req-15.0.1",
+      "check": "cppcoreguidelines-special-member-functions",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 15.1.1",
+      "diagnostic": "misra-cpp2023-req-15.1.1",
+      "check": "clang-analyzer-optin.cplusplus.VirtualCall",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 15.1.3",
+      "diagnostic": "misra-cpp2023-req-15.1.3",
+      "check": "google-explicit-constructor",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Directive 15.8.1",
+      "diagnostic": "misra-cpp2023-req-15.8.1",
+      "check": "bugprone-unhandled-self-assignment",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 18.3.2",
+      "diagnostic": "misra-cpp2023-req-18.3.2",
+      "check": "misc-throw-by-value-catch-by-reference",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 18.5.1",
+      "diagnostic": "misra-cpp2023-adv-18.5.1",
+      "check": "bugprone-exception-escape",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 19.2.1",
+      "diagnostic": "misra-cpp2023-req-19.2.1",
+      "check": "llvm-header-guard",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 19.3.4",
+      "diagnostic": "misra-cpp2023-req-19.3.4",
+      "check": "bugprone-macro-parentheses",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 28.6.1",
+      "diagnostic": "misra-cpp2023-req-28.6.1",
+      "check": "performance-move-const-arg",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 28.6.2",
+      "diagnostic": "misra-cpp2023-req-28.6.2",
+      "check": "cppcoreguidelines-missing-std-forward",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 28.6.3",
+      "diagnostic": "misra-cpp2023-req-28.6.3",
+      "check": "bugprone-use-after-move",
+      "coverage": "partial"
+    },
+    {
+      "guideline": "Rule 28.6.4",
+      "diagnostic": "misra-cpp2023-req-28.6.4",
+      "check": "bugprone-unused-return-value",
+      "coverage": "partial"
+    }
+  ]
+}
