@@ -2,268 +2,1222 @@
   "name": "MISRA C:2012",
   "diagnostic-mappings": [
     {
+      "guideline": "Directive 4.6",
+      "diagnostic": "misra-c2012-adv-4.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 4.7",
+      "diagnostic": "misra-c2012-req-4.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 4.8",
+      "diagnostic": "misra-c2012-adv-4.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 4.9",
+      "diagnostic": "misra-c2012-adv-4.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
       "guideline": "Directive 4.10",
       "diagnostic": "misra-c2012-req-4.10",
-      "check": "llvm-header-guard",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 4.12",
+      "diagnostic": "misra-c2012-req-4.12",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 5.3",
+      "diagnostic": "misra-c2012-req-5.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 1.5",
+      "diagnostic": "misra-c2012-req-1.5",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 2.1",
       "diagnostic": "misra-c2012-req-2.1",
-      "check": "clang-analyzer-alpha.deadcode.UnreachableCode",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 2.2",
       "diagnostic": "misra-c2012-req-2.2",
-      "check": "clang-analyzer-deadcode.DeadStores",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 2.3",
       "diagnostic": "misra-c2012-adv-2.3",
-      "check": "automotive-unused-type",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 2.4",
       "diagnostic": "misra-c2012-adv-2.4",
-      "check": "automotive-unused-type",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 2.5",
       "diagnostic": "misra-c2012-adv-2.5",
-      "check": "misra-c2023-adv-2.5",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 2.6",
       "diagnostic": "misra-c2012-adv-2.6",
-      "check": "misra-c2023-adv-2.6",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 2.7",
       "diagnostic": "misra-c2012-adv-2.7",
-      "check": "misc-unused-parameters",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 2.8",
       "diagnostic": "misra-c2012-adv-2.8",
-      "check": "misra-c2023-adv-2.8",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 3.1",
       "diagnostic": "misra-c2012-req-3.1",
-      "check": "automotive-avoid-comment-within-comment",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 3.2",
       "diagnostic": "misra-c2012-req-3.2",
-      "check": "automotive-avoid-line-splicing-within-comment",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 4.1",
       "diagnostic": "misra-c2012-req-4.1",
-      "check": "automotive-unterminated-escape-sequence",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 4.2",
+      "diagnostic": "misra-c2012-adv-4.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.1",
+      "diagnostic": "misra-c2012-req-5.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.2",
+      "diagnostic": "misra-c2012-req-5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.3",
+      "diagnostic": "misra-c2012-req-5.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.4",
+      "diagnostic": "misra-c2012-req-5.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.5",
+      "diagnostic": "misra-c2012-req-5.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.6",
+      "diagnostic": "misra-c2012-req-5.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.7",
+      "diagnostic": "misra-c2012-req-5.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.8",
+      "diagnostic": "misra-c2012-req-5.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.9",
+      "diagnostic": "misra-c2012-adv-5.9",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 6.1",
       "diagnostic": "misra-c2012-req-6.1",
-      "check": "automotive-wrong-bitfield-type",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 6.2",
       "diagnostic": "misra-c2012-req-6.2",
-      "check": "automotive-avoid-signed-single-bitfield",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 6.3",
       "diagnostic": "misra-c2012-req-6.3",
-      "check": "automotive-avoid-bitfield-in-union",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 7.1",
       "diagnostic": "misra-c2012-req-7.1",
-      "check": "automotive-avoid-octal-number",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.2",
+      "diagnostic": "misra-c2012-req-7.2",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 7.3",
       "diagnostic": "misra-c2012-req-7.3",
-      "check": "automotive-avoid-lowercase-literal-suffix",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.4",
+      "diagnostic": "misra-c2012-req-7.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.5",
+      "diagnostic": "misra-c2012-man-7.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.6",
+      "diagnostic": "misra-c2012-req-7.6",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 8.1",
       "diagnostic": "misra-c2012-req-8.1",
-      "check": "automotive-implicit-int",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2",
+      "diagnostic": "misra-c2012-req-8.2",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 8.3",
       "diagnostic": "misra-c2012-req-8.3",
-      "check": "misra-c2023-req-8.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.4",
+      "diagnostic": "misra-c2012-req-8.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.5",
+      "diagnostic": "misra-c2012-req-8.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.6",
+      "diagnostic": "misra-c2012-req-8.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.7",
+      "diagnostic": "misra-c2012-adv-8.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.8",
+      "diagnostic": "misra-c2012-req-8.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.9",
+      "diagnostic": "misra-c2012-adv-8.9",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 8.10",
       "diagnostic": "misra-c2012-req-8.10",
-      "check": "misra-c2023-req-8.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.11",
+      "diagnostic": "misra-c2012-adv-8.11",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.12",
+      "diagnostic": "misra-c2012-req-8.12",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.13",
+      "diagnostic": "misra-c2012-adv-8.13",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 8.14",
       "diagnostic": "misra-c2012-req-8.14",
-      "check": "misra-c2023-req-8.14",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.15",
+      "diagnostic": "misra-c2012-req-8.15",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.16",
+      "diagnostic": "misra-c2012-adv-8.16",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.17",
+      "diagnostic": "misra-c2012-adv-8.17",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.1",
+      "diagnostic": "misra-c2012-man-9.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.2",
+      "diagnostic": "misra-c2012-req-9.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.3",
+      "diagnostic": "misra-c2012-req-9.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.4",
+      "diagnostic": "misra-c2012-req-9.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.5",
+      "diagnostic": "misra-c2012-req-9.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.6",
+      "diagnostic": "misra-c2012-req-9.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.7",
+      "diagnostic": "misra-c2012-man-9.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.1",
+      "diagnostic": "misra-c2012-req-10.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.2",
+      "diagnostic": "misra-c2012-req-10.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.3",
+      "diagnostic": "misra-c2012-req-10.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.4",
+      "diagnostic": "misra-c2012-req-10.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.5",
+      "diagnostic": "misra-c2012-adv-10.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.6",
+      "diagnostic": "misra-c2012-req-10.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.7",
+      "diagnostic": "misra-c2012-req-10.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.8",
+      "diagnostic": "misra-c2012-req-10.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.1",
+      "diagnostic": "misra-c2012-req-11.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.2",
+      "diagnostic": "misra-c2012-req-11.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.3",
+      "diagnostic": "misra-c2012-req-11.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.4",
+      "diagnostic": "misra-c2012-adv-11.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.5",
+      "diagnostic": "misra-c2012-adv-11.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.6",
+      "diagnostic": "misra-c2012-req-11.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.7",
+      "diagnostic": "misra-c2012-req-11.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.8",
+      "diagnostic": "misra-c2012-req-11.8",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 11.9",
       "diagnostic": "misra-c2012-req-11.9",
-      "check": "misra-c2023-req-11.3",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.10",
+      "diagnostic": "misra-c2012-req-11.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.1",
+      "diagnostic": "misra-c2012-adv-12.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.2",
+      "diagnostic": "misra-c2012-req-12.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 12.3",
       "diagnostic": "misra-c2012-adv-12.3",
-      "check": "misra-c2023-adv-12.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.4",
+      "diagnostic": "misra-c2012-adv-12.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.5",
+      "diagnostic": "misra-c2012-man-12.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.6",
+      "diagnostic": "misra-c2012-req-12.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.1",
+      "diagnostic": "misra-c2012-req-13.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.2",
+      "diagnostic": "misra-c2012-req-13.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.3",
+      "diagnostic": "misra-c2012-adv-13.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.4",
+      "diagnostic": "misra-c2012-adv-13.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.5",
+      "diagnostic": "misra-c2012-req-13.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.6",
+      "diagnostic": "misra-c2012-req-13.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 14.1",
+      "diagnostic": "misra-c2012-req-14.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 14.2",
+      "diagnostic": "misra-c2012-req-14.2",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 14.3",
       "diagnostic": "misra-c2012-req-14.3",
-      "check": "misra-invariant-control",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 14.4",
+      "diagnostic": "misra-c2012-req-14.4",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 15.1",
       "diagnostic": "misra-c2012-adv-15.1",
-      "check": "misra-c2023-adv-15.1",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 15.2",
       "diagnostic": "misra-c2012-req-15.2",
-      "check": "misra-c2023-req-15.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.3",
+      "diagnostic": "misra-c2012-req-15.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.4",
+      "diagnostic": "misra-c2012-adv-15.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.5",
+      "diagnostic": "misra-c2012-adv-15.5",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 15.6",
       "diagnostic": "misra-c2012-req-15.6",
-      "check": "automotive-missing-compound",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.7",
+      "diagnostic": "misra-c2012-req-15.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.1",
+      "diagnostic": "misra-c2012-req-16.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.2",
+      "diagnostic": "misra-c2012-req-16.2",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 16.3",
       "diagnostic": "misra-c2012-req-16.3",
-      "check": "automotive-missing-break-in-case",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 16.4",
       "diagnostic": "misra-c2012-req-16.4",
-      "check": "bugprone-switch-missing-default-case",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.5",
+      "diagnostic": "misra-c2012-req-16.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.6",
+      "diagnostic": "misra-c2012-req-16.6",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 16.7",
       "diagnostic": "misra-c2012-req-16.7",
-      "check": "misra-c2023-req-16.7",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 17.1",
       "diagnostic": "misra-c2012-req-17.1",
-      "check": "misra-c2023-req-17.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.2",
+      "diagnostic": "misra-c2012-req-17.2",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 17.3",
       "diagnostic": "misra-c2012-man-17.3",
-      "check": "clang-diagnostic-implicit-function-declaration",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.4",
+      "diagnostic": "misra-c2012-man-17.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.5",
+      "diagnostic": "misra-c2012-req-17.5",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 17.6",
       "diagnostic": "misra-c2012-man-17.6",
-      "check": "clang-diagnostic-error",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 17.7",
       "diagnostic": "misra-c2012-req-17.7",
-      "check": "bugprone-unused-return-value",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.8",
+      "diagnostic": "misra-c2012-adv-17.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.9",
+      "diagnostic": "misra-c2012-man-17.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.10",
+      "diagnostic": "misra-c2012-req-17.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.11",
+      "diagnostic": "misra-c2012-adv-17.11",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.12",
+      "diagnostic": "misra-c2012-adv-17.12",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.13",
+      "diagnostic": "misra-c2012-req-17.13",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.1",
+      "diagnostic": "misra-c2012-req-18.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.2",
+      "diagnostic": "misra-c2012-req-18.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.3",
+      "diagnostic": "misra-c2012-req-18.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.4",
+      "diagnostic": "misra-c2012-adv-18.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.5",
+      "diagnostic": "misra-c2012-adv-18.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.6",
+      "diagnostic": "misra-c2012-req-18.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.7",
+      "diagnostic": "misra-c2012-req-18.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.8",
+      "diagnostic": "misra-c2012-req-18.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.9",
+      "diagnostic": "misra-c2012-req-18.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.10",
+      "diagnostic": "misra-c2012-man-18.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.1",
+      "diagnostic": "misra-c2012-man-19.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.2",
+      "diagnostic": "misra-c2012-adv-19.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.1",
+      "diagnostic": "misra-c2012-adv-20.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.2",
+      "diagnostic": "misra-c2012-req-20.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 20.3",
       "diagnostic": "misra-c2012-req-20.3",
-      "check": "clang-diagnostic-error",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.4",
+      "diagnostic": "misra-c2012-req-20.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.5",
+      "diagnostic": "misra-c2012-adv-20.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.6",
+      "diagnostic": "misra-c2012-req-20.6",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 20.7",
       "diagnostic": "misra-c2012-req-20.7",
-      "check": "bugprone-macro-parentheses",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.8",
+      "diagnostic": "misra-c2012-req-20.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.9",
+      "diagnostic": "misra-c2012-req-20.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.10",
+      "diagnostic": "misra-c2012-adv-20.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.11",
+      "diagnostic": "misra-c2012-req-20.11",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.12",
+      "diagnostic": "misra-c2012-req-20.12",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.13",
+      "diagnostic": "misra-c2012-req-20.13",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 20.14",
+      "diagnostic": "misra-c2012-req-20.14",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.1",
       "diagnostic": "misra-c2012-req-21.1",
-      "check": "bugprone-reserved-identifier",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.2",
+      "diagnostic": "misra-c2012-req-21.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.3",
       "diagnostic": "misra-c2012-req-21.3",
-      "check": "misra-c2023-req-21.5",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.4",
+      "diagnostic": "misra-c2012-req-21.4",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.5",
       "diagnostic": "misra-c2012-req-21.5",
-      "check": "misra-c2023-req-21.5",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.6",
+      "diagnostic": "misra-c2012-req-21.6",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.7",
       "diagnostic": "misra-c2012-req-21.7",
-      "check": "cert-err34-c",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.8",
+      "diagnostic": "misra-c2012-req-21.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.9",
+      "diagnostic": "misra-c2012-req-21.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.10",
+      "diagnostic": "misra-c2012-req-21.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.11",
+      "diagnostic": "misra-c2012-adv-21.11",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.12",
+      "diagnostic": "misra-c2012-req-21.12",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.13",
+      "diagnostic": "misra-c2012-man-21.13",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.14",
+      "diagnostic": "misra-c2012-req-21.14",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.15",
+      "diagnostic": "misra-c2012-req-21.15",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.16",
+      "diagnostic": "misra-c2012-req-21.16",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.17",
+      "diagnostic": "misra-c2012-man-21.17",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.18",
       "diagnostic": "misra-c2012-man-21.18",
-      "check": "bugprone-not-null-terminated-result",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.19",
+      "diagnostic": "misra-c2012-man-21.19",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.20",
+      "diagnostic": "misra-c2012-man-21.20",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.21",
       "diagnostic": "misra-c2012-req-21.21",
-      "check": "cert-env33-c",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.22",
+      "diagnostic": "misra-c2012-man-21.22",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.23",
+      "diagnostic": "misra-c2012-req-21.23",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 21.24",
       "diagnostic": "misra-c2012-req-21.24",
-      "check": "cert-msc30-c",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.25",
+      "diagnostic": "misra-c2012-req-21.25",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.26",
+      "diagnostic": "misra-c2012-req-21.26",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 22.1",
       "diagnostic": "misra-c2012-req-22.1",
-      "check": "clang-analyzer-unix.Malloc",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.2",
+      "diagnostic": "misra-c2012-man-22.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.3",
+      "diagnostic": "misra-c2012-req-22.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.4",
+      "diagnostic": "misra-c2012-man-22.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.5",
+      "diagnostic": "misra-c2012-man-22.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.6",
+      "diagnostic": "misra-c2012-man-22.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.7",
+      "diagnostic": "misra-c2012-req-22.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.8",
+      "diagnostic": "misra-c2012-req-22.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.9",
+      "diagnostic": "misra-c2012-req-22.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.10",
+      "diagnostic": "misra-c2012-req-22.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.11",
+      "diagnostic": "misra-c2012-req-22.11",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.12",
+      "diagnostic": "misra-c2012-man-22.12",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.13",
+      "diagnostic": "misra-c2012-req-22.13",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.14",
+      "diagnostic": "misra-c2012-man-22.14",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.15",
+      "diagnostic": "misra-c2012-req-22.15",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.16",
+      "diagnostic": "misra-c2012-req-22.16",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.17",
+      "diagnostic": "misra-c2012-req-22.17",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.18",
+      "diagnostic": "misra-c2012-req-22.18",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.19",
+      "diagnostic": "misra-c2012-req-22.19",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.20",
+      "diagnostic": "misra-c2012-man-22.20",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.1",
+      "diagnostic": "misra-c2012-adv-23.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.2",
+      "diagnostic": "misra-c2012-req-23.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.3",
+      "diagnostic": "misra-c2012-adv-23.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.4",
+      "diagnostic": "misra-c2012-req-23.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.5",
+      "diagnostic": "misra-c2012-adv-23.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.6",
+      "diagnostic": "misra-c2012-req-23.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.7",
+      "diagnostic": "misra-c2012-adv-23.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.8",
+      "diagnostic": "misra-c2012-req-23.8",
+      "check": "misra-tidy",
+      "coverage": "full"
     }
   ]
 }
