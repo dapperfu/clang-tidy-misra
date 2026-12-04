@@ -4,188 +4,1052 @@
     {
       "guideline": "Rule 0.0.1",
       "diagnostic": "misra-cpp2023-req-0.0.1",
-      "check": "clang-analyzer-alpha.deadcode.UnreachableCode",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 0.0.2",
       "diagnostic": "misra-cpp2023-adv-0.0.2",
-      "check": "bugprone-redundant-branch-condition",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 0.1.1",
+      "diagnostic": "misra-cpp2023-req-0.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 0.1.2",
       "diagnostic": "misra-cpp2023-adv-0.1.2",
-      "check": "bugprone-unused-return-value",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 0.2.1",
       "diagnostic": "misra-cpp2023-adv-0.2.1",
-      "check": "bugprone-unused-local-non-trivial-variable",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 0.2.2",
       "diagnostic": "misra-cpp2023-req-0.2.2",
-      "check": "misc-unused-parameters",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 0.2.3",
+      "diagnostic": "misra-cpp2023-adv-0.2.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 0.2.4",
+      "diagnostic": "misra-cpp2023-adv-0.2.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 4.1.2",
+      "diagnostic": "misra-cpp2023-req-4.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 4.6.1",
       "diagnostic": "misra-cpp2023-req-4.6.1",
-      "check": "clang-diagnostic-unsequenced",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.0.1",
+      "diagnostic": "misra-cpp2023-adv-5.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.7.1",
+      "diagnostic": "misra-cpp2023-req-5.7.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.7.3",
+      "diagnostic": "misra-cpp2023-req-5.7.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.10.1",
+      "diagnostic": "misra-cpp2023-req-5.10.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.1",
+      "diagnostic": "misra-cpp2023-req-5.13.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.2",
+      "diagnostic": "misra-cpp2023-req-5.13.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.3",
+      "diagnostic": "misra-cpp2023-req-5.13.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.4",
+      "diagnostic": "misra-cpp2023-req-5.13.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.5",
+      "diagnostic": "misra-cpp2023-req-5.13.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.6",
+      "diagnostic": "misra-cpp2023-req-5.13.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 5.13.7",
+      "diagnostic": "misra-cpp2023-req-5.13.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Directive 5.7.2",
+      "diagnostic": "misra-cpp2023-adv-5.7.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.0.1",
+      "diagnostic": "misra-cpp2023-req-6.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.0.2",
+      "diagnostic": "misra-cpp2023-adv-6.0.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.0.3",
+      "diagnostic": "misra-cpp2023-adv-6.0.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.0.4",
+      "diagnostic": "misra-cpp2023-req-6.0.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.2.1",
+      "diagnostic": "misra-cpp2023-req-6.2.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.2.2",
+      "diagnostic": "misra-cpp2023-req-6.2.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.2.3",
+      "diagnostic": "misra-cpp2023-req-6.2.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.2.4",
+      "diagnostic": "misra-cpp2023-req-6.2.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.4.1",
+      "diagnostic": "misra-cpp2023-req-6.4.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.4.2",
+      "diagnostic": "misra-cpp2023-req-6.4.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.4.3",
+      "diagnostic": "misra-cpp2023-req-6.4.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.5.1",
+      "diagnostic": "misra-cpp2023-adv-6.5.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.5.2",
+      "diagnostic": "misra-cpp2023-adv-6.5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.7.1",
+      "diagnostic": "misra-cpp2023-req-6.7.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.7.2",
+      "diagnostic": "misra-cpp2023-req-6.7.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.8.1",
+      "diagnostic": "misra-cpp2023-req-6.8.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.8.2",
+      "diagnostic": "misra-cpp2023-req-6.8.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.8.3",
+      "diagnostic": "misra-cpp2023-req-6.8.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.8.4",
+      "diagnostic": "misra-cpp2023-adv-6.8.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.9.1",
+      "diagnostic": "misra-cpp2023-req-6.9.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 6.9.2",
+      "diagnostic": "misra-cpp2023-adv-6.9.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.0.1",
+      "diagnostic": "misra-cpp2023-req-7.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.0.2",
+      "diagnostic": "misra-cpp2023-req-7.0.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.0.3",
+      "diagnostic": "misra-cpp2023-req-7.0.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.0.4",
+      "diagnostic": "misra-cpp2023-req-7.0.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.0.5",
+      "diagnostic": "misra-cpp2023-req-7.0.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.0.6",
+      "diagnostic": "misra-cpp2023-req-7.0.6",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 7.11.1",
       "diagnostic": "misra-cpp2023-req-7.11.1",
-      "check": "modernize-use-nullptr",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.11.2",
+      "diagnostic": "misra-cpp2023-req-7.11.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 7.11.3",
+      "diagnostic": "misra-cpp2023-req-7.11.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.0.1",
+      "diagnostic": "misra-cpp2023-adv-8.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.1.1",
+      "diagnostic": "misra-cpp2023-req-8.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.1.2",
+      "diagnostic": "misra-cpp2023-adv-8.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.1",
+      "diagnostic": "misra-cpp2023-req-8.2.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 8.2.2",
       "diagnostic": "misra-cpp2023-req-8.2.2",
-      "check": "cppcoreguidelines-pro-type-cstyle-cast",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 8.2.3",
       "diagnostic": "misra-cpp2023-req-8.2.3",
-      "check": "cppcoreguidelines-pro-type-const-cast",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.4",
+      "diagnostic": "misra-cpp2023-req-8.2.4",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 8.2.5",
       "diagnostic": "misra-cpp2023-req-8.2.5",
-      "check": "cppcoreguidelines-pro-type-reinterpret-cast",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.6",
+      "diagnostic": "misra-cpp2023-req-8.2.6",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.7",
+      "diagnostic": "misra-cpp2023-adv-8.2.7",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.8",
+      "diagnostic": "misra-cpp2023-req-8.2.8",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.9",
+      "diagnostic": "misra-cpp2023-req-8.2.9",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.10",
+      "diagnostic": "misra-cpp2023-req-8.2.10",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.2.11",
+      "diagnostic": "misra-cpp2023-req-8.2.11",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.3.1",
+      "diagnostic": "misra-cpp2023-adv-8.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.3.2",
+      "diagnostic": "misra-cpp2023-adv-8.3.2",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 8.7.1",
       "diagnostic": "misra-cpp2023-req-8.7.1",
-      "check": "cppcoreguidelines-pro-bounds-pointer-arithmetic",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.7.2",
+      "diagnostic": "misra-cpp2023-req-8.7.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.9.1",
+      "diagnostic": "misra-cpp2023-req-8.9.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.14.1",
+      "diagnostic": "misra-cpp2023-adv-8.14.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.18.1",
+      "diagnostic": "misra-cpp2023-req-8.18.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.18.2",
+      "diagnostic": "misra-cpp2023-adv-8.18.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.19.1",
+      "diagnostic": "misra-cpp2023-adv-8.19.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 8.20.1",
+      "diagnostic": "misra-cpp2023-adv-8.20.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.2.1",
+      "diagnostic": "misra-cpp2023-req-9.2.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 9.3.1",
       "diagnostic": "misra-cpp2023-req-9.3.1",
-      "check": "readability-braces-around-statements",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.4.1",
+      "diagnostic": "misra-cpp2023-req-9.4.1",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 9.4.2",
       "diagnostic": "misra-cpp2023-req-9.4.2",
-      "check": "bugprone-switch-missing-default-case",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.5.1",
+      "diagnostic": "misra-cpp2023-adv-9.5.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.5.2",
+      "diagnostic": "misra-cpp2023-req-9.5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 9.6.1",
       "diagnostic": "misra-cpp2023-adv-9.6.1",
-      "check": "cppcoreguidelines-avoid-goto",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.6.2",
+      "diagnostic": "misra-cpp2023-req-9.6.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.6.3",
+      "diagnostic": "misra-cpp2023-req-9.6.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 9.6.4",
+      "diagnostic": "misra-cpp2023-req-9.6.4",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 9.6.5",
       "diagnostic": "misra-cpp2023-req-9.6.5",
-      "check": "clang-diagnostic-return-type",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.0.1",
+      "diagnostic": "misra-cpp2023-adv-10.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.1.1",
+      "diagnostic": "misra-cpp2023-adv-10.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.1.2",
+      "diagnostic": "misra-cpp2023-req-10.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.2.1",
+      "diagnostic": "misra-cpp2023-req-10.2.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.2.2",
+      "diagnostic": "misra-cpp2023-adv-10.2.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.2.3",
+      "diagnostic": "misra-cpp2023-req-10.2.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 10.3.1",
+      "diagnostic": "misra-cpp2023-adv-10.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 10.4.1",
       "diagnostic": "misra-cpp2023-req-10.4.1",
-      "check": "hicpp-no-assembler",
+      "check": "misra-tidy",
       "coverage": "full"
     },
     {
       "guideline": "Rule 11.3.1",
       "diagnostic": "misra-cpp2023-adv-11.3.1",
-      "check": "cppcoreguidelines-avoid-c-arrays",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.3.2",
+      "diagnostic": "misra-cpp2023-adv-11.3.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.6.1",
+      "diagnostic": "misra-cpp2023-adv-11.6.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 11.6.2",
       "diagnostic": "misra-cpp2023-req-11.6.2",
-      "check": "clang-analyzer-core.uninitialized.Assign",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 11.6.3",
+      "diagnostic": "misra-cpp2023-req-11.6.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.2.1",
+      "diagnostic": "misra-cpp2023-adv-12.2.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.2.2",
+      "diagnostic": "misra-cpp2023-req-12.2.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 12.2.3",
+      "diagnostic": "misra-cpp2023-req-12.2.3",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 12.3.1",
       "diagnostic": "misra-cpp2023-req-12.3.1",
-      "check": "cppcoreguidelines-pro-type-union-access",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.1.1",
+      "diagnostic": "misra-cpp2023-adv-13.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.1.2",
+      "diagnostic": "misra-cpp2023-req-13.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.3.1",
+      "diagnostic": "misra-cpp2023-req-13.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.3.2",
+      "diagnostic": "misra-cpp2023-req-13.3.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.3.3",
+      "diagnostic": "misra-cpp2023-req-13.3.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 13.3.4",
+      "diagnostic": "misra-cpp2023-req-13.3.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 14.1.1",
+      "diagnostic": "misra-cpp2023-adv-14.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 15.0.1",
       "diagnostic": "misra-cpp2023-req-15.0.1",
-      "check": "cppcoreguidelines-special-member-functions",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.0.2",
+      "diagnostic": "misra-cpp2023-adv-15.0.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 15.1.1",
       "diagnostic": "misra-cpp2023-req-15.1.1",
-      "check": "clang-analyzer-optin.cplusplus.VirtualCall",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.1.2",
+      "diagnostic": "misra-cpp2023-adv-15.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 15.1.3",
       "diagnostic": "misra-cpp2023-req-15.1.3",
-      "check": "google-explicit-constructor",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.1.4",
+      "diagnostic": "misra-cpp2023-adv-15.1.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 15.1.5",
+      "diagnostic": "misra-cpp2023-req-15.1.5",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Directive 15.8.1",
       "diagnostic": "misra-cpp2023-req-15.8.1",
-      "check": "bugprone-unhandled-self-assignment",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.5.1",
+      "diagnostic": "misra-cpp2023-req-16.5.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.5.2",
+      "diagnostic": "misra-cpp2023-req-16.5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 16.6.1",
+      "diagnostic": "misra-cpp2023-adv-16.6.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 17.8.1",
+      "diagnostic": "misra-cpp2023-req-17.8.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.1.1",
+      "diagnostic": "misra-cpp2023-req-18.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.1.2",
+      "diagnostic": "misra-cpp2023-req-18.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.3.1",
+      "diagnostic": "misra-cpp2023-adv-18.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 18.3.2",
       "diagnostic": "misra-cpp2023-req-18.3.2",
-      "check": "misc-throw-by-value-catch-by-reference",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.3.3",
+      "diagnostic": "misra-cpp2023-req-18.3.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.4.1",
+      "diagnostic": "misra-cpp2023-req-18.4.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 18.5.1",
       "diagnostic": "misra-cpp2023-adv-18.5.1",
-      "check": "bugprone-exception-escape",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 18.5.2",
+      "diagnostic": "misra-cpp2023-adv-18.5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.0.1",
+      "diagnostic": "misra-cpp2023-req-19.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.0.2",
+      "diagnostic": "misra-cpp2023-req-19.0.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.0.3",
+      "diagnostic": "misra-cpp2023-adv-19.0.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.0.4",
+      "diagnostic": "misra-cpp2023-adv-19.0.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.1.1",
+      "diagnostic": "misra-cpp2023-req-19.1.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.1.2",
+      "diagnostic": "misra-cpp2023-req-19.1.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.1.3",
+      "diagnostic": "misra-cpp2023-req-19.1.3",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 19.2.1",
       "diagnostic": "misra-cpp2023-req-19.2.1",
-      "check": "llvm-header-guard",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.2.2",
+      "diagnostic": "misra-cpp2023-req-19.2.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.2.3",
+      "diagnostic": "misra-cpp2023-req-19.2.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.3.1",
+      "diagnostic": "misra-cpp2023-adv-19.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.3.2",
+      "diagnostic": "misra-cpp2023-req-19.3.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.3.3",
+      "diagnostic": "misra-cpp2023-req-19.3.3",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 19.3.4",
       "diagnostic": "misra-cpp2023-req-19.3.4",
-      "check": "bugprone-macro-parentheses",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.3.5",
+      "diagnostic": "misra-cpp2023-adv-19.3.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 19.6.1",
+      "diagnostic": "misra-cpp2023-adv-19.6.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.2.1",
+      "diagnostic": "misra-cpp2023-req-21.2.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.2.2",
+      "diagnostic": "misra-cpp2023-req-21.2.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.2.3",
+      "diagnostic": "misra-cpp2023-req-21.2.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.2.4",
+      "diagnostic": "misra-cpp2023-req-21.2.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.6.1",
+      "diagnostic": "misra-cpp2023-adv-21.6.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.6.2",
+      "diagnostic": "misra-cpp2023-req-21.6.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.6.3",
+      "diagnostic": "misra-cpp2023-req-21.6.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.6.4",
+      "diagnostic": "misra-cpp2023-req-21.6.4",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.6.5",
+      "diagnostic": "misra-cpp2023-req-21.6.5",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.10.1",
+      "diagnostic": "misra-cpp2023-req-21.10.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.10.2",
+      "diagnostic": "misra-cpp2023-req-21.10.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 21.10.3",
+      "diagnostic": "misra-cpp2023-req-21.10.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.3.1",
+      "diagnostic": "misra-cpp2023-req-22.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 22.4.1",
+      "diagnostic": "misra-cpp2023-req-22.4.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 23.11.1",
+      "diagnostic": "misra-cpp2023-adv-23.11.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 24.5.1",
+      "diagnostic": "misra-cpp2023-req-24.5.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 24.5.2",
+      "diagnostic": "misra-cpp2023-req-24.5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 25.5.1",
+      "diagnostic": "misra-cpp2023-req-25.5.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 25.5.2",
+      "diagnostic": "misra-cpp2023-man-25.5.2",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 25.5.3",
+      "diagnostic": "misra-cpp2023-man-25.5.3",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 26.3.1",
+      "diagnostic": "misra-cpp2023-adv-26.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 28.3.1",
+      "diagnostic": "misra-cpp2023-req-28.3.1",
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 28.6.1",
       "diagnostic": "misra-cpp2023-req-28.6.1",
-      "check": "performance-move-const-arg",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 28.6.2",
       "diagnostic": "misra-cpp2023-req-28.6.2",
-      "check": "cppcoreguidelines-missing-std-forward",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 28.6.3",
       "diagnostic": "misra-cpp2023-req-28.6.3",
-      "check": "bugprone-use-after-move",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
     },
     {
       "guideline": "Rule 28.6.4",
       "diagnostic": "misra-cpp2023-req-28.6.4",
-      "check": "bugprone-unused-return-value",
-      "coverage": "partial"
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 30.0.1",
+      "diagnostic": "misra-cpp2023-req-30.0.1",
+      "check": "misra-tidy",
+      "coverage": "full"
+    },
+    {
+      "guideline": "Rule 30.0.2",
+      "diagnostic": "misra-cpp2023-req-30.0.2",
+      "check": "misra-tidy",
+      "coverage": "full"
     }
   ]
 }
